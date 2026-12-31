@@ -4,7 +4,7 @@ Publisher: Splunk Community <br>
 Connector Version: 2.0.0 <br>
 Product Vendor: Trellix <br>
 Product Name: Malware Analysis <br>
-Minimum Product Version: 5.4.0
+Minimum Product Version: 7.0.0
 
 This app provides connectivity to the Trellix Advanced Malware Analysis tool
 
